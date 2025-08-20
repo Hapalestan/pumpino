@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>پمپینو - فروشگاه تخصصی قطعات پمپ</title>
+    <meta name="description" content="فروشگاه تخصصی پمپینو، ارائه‌دهنده انواع قطعات پمپ با بهترین کیفیت و ضمانت اصالت کالا. ارسال سریع به سراسر کشور." />
+    <meta name="keywords" content="قطعات پمپ, پمپ آب, مکانیکال سیل, پروانه پمپ, خازن پمپ, لوازم یدکی پمپ" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap');
+      body {
+        font-family: 'Vazirmatn', sans-serif;
+      }
+      @keyframes fade-in-up {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fade-in-up {
+        animation: fade-in-up 0.3s ease-out forwards;
+      }
+      @keyframes scroll-up {
+        from {
+          transform: translateY(0%);
+        }
+        to {
+          transform: translateY(-50%);
+        }
+      }
+      .scrolling-column-content {
+        animation: scroll-up linear infinite;
+      }
+      .scrolling-column:hover .scrolling-column-content {
+        animation-play-state: paused;
+      }
+      /* New styles for announcement ticker */
+      @keyframes scroll-horizontal {
+        from {
+          transform: translateX(0%);
+        }
+        to {
+          transform: translateX(-50%); /* Use -50% because we duplicate the content */
+        }
+      }
+      .animate-scroll-horizontal {
+        animation: scroll-horizontal 40s linear infinite;
+      }
+      .hover\:pause-animation:hover {
+        animation-play-state: paused;
+      }
+      
+      /* Print Styles */
+      @media print {
+        body * {
+          visibility: hidden;
+        }
+        #printable-invoice, #printable-invoice *,
+        #printable-user-invoice, #printable-user-invoice * {
+          visibility: visible;
+        }
+        #printable-invoice,
+        #printable-user-invoice {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100%;
+          padding: 20px;
+        }
+        .no-print {
+          display: none !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@18.2.0/",
+    "react/": "https://esm.sh/react@18.2.0/",
+    "react": "https://esm.sh/react@18.2.0",
+    "@react-pdf/renderer": "https://esm.sh/@react-pdf/renderer@^4.3.0",
+    "@google/genai": "https://esm.sh/@google/genai"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
